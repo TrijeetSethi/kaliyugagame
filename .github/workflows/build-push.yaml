@@ -1,0 +1,50 @@
+# Build the site image and push it to GitHub Container Registry (GHCR) on
+# every push to main. Flux Image Automation in the homelab cluster watches
+# ghcr.io/trijeetsethi/kaliyugagame, picks up the new tag, and deploys it —
+# no homelab credentials live here. The only credential this workflow uses is
+# the auto-issued GITHUB_TOKEN, scoped to this one run and this repo's own
+# GHCR package.
+#
+# One-time setup after the first push: make the GHCR package "kaliyugagame"
+# PUBLIC (github.com/users/TrijeetSethi/packages/container/kaliyugagame/settings
+# -> Change visibility) so the cluster can pull it without a secret.
+
+name: Build + push kaliyugagame
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build-push:
+    runs-on: ubuntu-latest
+    env:
+      IMAGE: ghcr.io/trijeetsethi/kaliyugagame
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Compute tag
+        id: tag
+        run: |
+          # <UTC-timestamp>-<short-sha>: fixed-width, zero-padded prefix so the
+          # cluster's Flux ImagePolicy (alphabetical asc) always selects the
+          # newest build. Matches filterTags '^[0-9]{14}-[0-9a-f]+$'.
+          ts=$(date -u +%Y%m%d%H%M%S)
+          short=$(git rev-parse --short=12 HEAD)
+          echo "tag=${ts}-${short}" >> "$GITHUB_OUTPUT"
+
+      - name: Log in to GHCR
+        run: echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+
+      - name: Build + push
+        env:
+          TAG: ${{ steps.tag.outputs.tag }}
+        run: |
+          docker build -t "${IMAGE}:${TAG}" .
+          docker push "${IMAGE}:${TAG}"
+          echo "Pushed ${IMAGE}:${TAG}"
