@@ -3,35 +3,71 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kali Yuga</title>
+    <title>Kali Yuga | Home</title>
+    <meta name="description" content="A dark, elegant landing site for the board game Kali Yuga." />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@nordhealth/components@latest/lib/index.min.js"></script>
   </head>
   <body>
-    <header>
-      <div>Kali Yuga</div>
-      <nav>
-        <div>Rulebook</div>
-        <div>Card Art</div>
-        <div>About</div>
+    <header class="site-header">
+      <a class="brand" href="index.html">Kali Yuga</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="how-to-play.html">How to Play</a>
+        <a class="nav-link" href="contact.html">Contact</a>
       </nav>
     </header>
+
     <main>
-      <section>
-        <div>A deck building game of Indian legend</div>
-        <div>Fast-paced fun!</div>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">A deck-building game of Indian legend</p>
+          <h1>A world in collapse, and a future waiting to be chosen.</h1>
+          <p class="hero-text">
+            Kali Yuga blends myth, strategy, and rapid deck building into a tense experience where every turn reshapes the fate of the land.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="how-to-play.html">See the Rules</a>
+            <a class="button secondary" href="contact.html">Reach the Studio</a>
+          </div>
+        </div>
+
+        <nord-card class="hero-card">
+          <h2>Why it stands out</h2>
+          <ul>
+            <li>Fast, tactical plays</li>
+            <li>Mythic themes and dramatic tension</li>
+            <li>High replay value in every match</li>
+          </ul>
+        </nord-card>
       </section>
-      <section>
-        <div>Kali Yuga, the Age of Despair, has descended upon the land. Calamities are tearing apart society while corruption festers within its underbelly.</div>
-        <div>The Devas, the deities that rule over this land, prepare for the world to be reborn into a golden age as society collapses and the natural order inverts.</div>
-        <div>For when the sun sets on Kali Yuga, the Kalki will appear to reforge the world into the next stage of existence. But which Deva will be Kalki?</div>
-        <div>That is for you to decide.</div>
-      </section>
-      <section>
-        <div>Rulebook</div>
-        <div>Card Art Gallery</div>
+
+      <section class="content-grid">
+        <nord-card>
+          <h2>The setting</h2>
+          <p>
+            Kali Yuga, the Age of Despair, has descended. Calamity tears through society while corruption grows in the shadows.
+          </p>
+        </nord-card>
+
+        <nord-card>
+          <h2>The Devas</h2>
+          <p>
+            The Devas prepare for rebirth as the old order fails and a new age rises from the ashes of the old.
+          </p>
+        </nord-card>
+
+        <nord-card>
+          <h2>The question</h2>
+          <p>
+            Which Deva will become Kalki and forge the world into its next stage of existence?
+          </p>
+        </nord-card>
       </section>
     </main>
-    <footer>
-      <div>2026</div>
+
+    <footer class="site-footer">
+      <p>© 2026 Statira</p>
     </footer>
   </body>
 </html>
