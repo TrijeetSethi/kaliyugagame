@@ -6,6 +6,10 @@
 
 FROM docker.io/library/nginx:alpine
 
+# Links the GHCR package to this repo so it appears under the repo's Packages
+# and the repo's GITHUB_TOKEN can push to it.
+LABEL org.opencontainers.image.source=https://github.com/TrijeetSethi/kaliyugagame
+
 COPY --chown=nginx:nginx . /usr/share/nginx/html
 
 # Minimal server config. printf (not a heredoc): the CI build engine can drop
