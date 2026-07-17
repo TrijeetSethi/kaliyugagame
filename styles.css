@@ -233,6 +233,12 @@ nord-button {
   }
 }
 
+img.card {
+  height: 300px;
+  width: 300px;
+  object-fit: contain;
+}
+
 img.profile {
   height: 200px;
   width: 200px;
