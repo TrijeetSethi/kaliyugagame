@@ -71,35 +71,62 @@
       </section>
 
       <nord-card class="accordion-card">
-        <h2>Game flow</h2>
+        <h2>Game Flow</h2>
+        <p>
+          Each player's turn consists of the following steps.
+        </p>
         <nord-accordion>
-          <nord-accordion-item value="setup">
+          <nord-accordion-item value="step-1">
             <nord-accordion-header>
-              <nord-accordion-trigger>Setup</nord-accordion-trigger>
+              <nord-accordion-trigger>1. Move Avatar</nord-accordion-trigger>
             </nord-accordion-header>
             <nord-accordion-panel>
-              Each player begins with a compact deck and a few key cards that
-              define their early strategy.
+                You must move your Avatar to a new, unoccupied board space.
             </nord-accordion-panel>
           </nord-accordion-item>
 
-          <nord-accordion-item value="turn-structure">
+          <nord-accordion-item value="step-2">
             <nord-accordion-header>
-              <nord-accordion-trigger>Turn structure</nord-accordion-trigger>
+              <nord-accordion-trigger>2. Play Card</nord-accordion-trigger>
             </nord-accordion-header>
             <nord-accordion-panel>
-              On each turn, draw, play, and react to the shifting board state
-              before passing the initiative onward.
+              Play one card from your hand into your mantra. Your mantra is a sequence of five cards. The cards in your mantra can <strong>Harmonize</strong> with each other or lead you to <em>Enlightenment</em>.
             </nord-accordion-panel>
           </nord-accordion-item>
 
-          <nord-accordion-item value="victory">
+          <nord-accordion-item value="step-3">
             <nord-accordion-header>
-              <nord-accordion-trigger>Victory</nord-accordion-trigger>
+              <nord-accordion-trigger>3. Resolve</nord-accordion-trigger>
             </nord-accordion-header>
             <nord-accordion-panel>
-              The game ends when the final crisis is resolved and one Deva has
-              seized the future.
+              Resolve your chosen space and played card in any order. Use the Resources from the space to pay for the effects of your card, or vice versa.
+            </nord-accordion-panel>
+          </nord-accordion-item>
+
+          <nord-accordion-item value="step-4">
+            <nord-accordion-header>
+              <nord-accordion-trigger>4. Mantra Finish</nord-accordion-trigger>
+            </nord-accordion-header>
+            <nord-accordion-panel>
+              If your mantra has five or more cards, finish it by discarding the cards and claiming a reward.
+            </nord-accordion-panel>
+          </nord-accordion-item>
+
+          <nord-accordion-item value="step-5">
+            <nord-accordion-header>
+              <nord-accordion-trigger>5. Calamity</nord-accordion-trigger>
+            </nord-accordion-header>
+            <nord-accordion-panel>
+              After enough mantras have been completed, the Calamities come to a head, allowing players to claim rewards if they've invested enough Strength...or suffer the consequences if they haven't.
+            </nord-accordion-panel>
+          </nord-accordion-item>
+
+          <nord-accordion-item value="step-6">
+            <nord-accordion-header>
+              <nord-accordion-trigger>6. Draw</nord-accordion-trigger>
+            </nord-accordion-header>
+            <nord-accordion-panel>
+              Refill your hand to 4 cards.
             </nord-accordion-panel>
           </nord-accordion-item>
         </nord-accordion>

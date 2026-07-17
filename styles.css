@@ -7,7 +7,7 @@
   --border: rgba(227, 169, 54, 0.22);
   --shadow: 0 16px 40px rgba(0, 0, 0, 0.24);
 
-  /* Nord token overrides to keep components in the Egyptian Midnight palette */
+  /* Nord token overrides */
   --n-color-background: #0e202f;
   --n-color-surface-background: #0e202f;
   --n-color-surface-canvas: #0e202f;
@@ -60,6 +60,10 @@ h1, h2, h3, h4, h5, h6 {
   font-family: 'Monarcha', Georgia, serif;
   font-weight: 400;
   font-style: normal;
+}
+
+nord-accordion-trigger {
+  --n-font-family: 'Monarcha', Georgia, serif;
 }
 
 a {
