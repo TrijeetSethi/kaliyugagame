@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kali Yuga | How to Play</title>
+    <link rel="stylesheet" href="https://nordcdn.net/ds/css/5.2.3/nord.min.css" />
+    <!-- Favicon links -->
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <!-- Fonts -->
+     <link rel="stylesheet" href="https://use.typekit.net/pug1kcl.css">
+    <!-- Nord WebComponents -->
+    <script type="module" src="https://nordcdn.net/ds/components/5.0.3/index.js"></script>
+    
+    <meta name="description" content="Learn how to play the board game Kali Yuga." />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <img src="assets/Title%20Text.png" alt="Kali Yuga home" />
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="how-to-play.html">How to Play</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-intro">
+        <p class="eyebrow">How to play</p>
+        <h1>Learn the essentials of enlightenment.</h1>
+        <p>
+          In Kali Yuga, you take on the role of a Deva: one of the many deities of this land. While you begin with only a humble group of devotees, you will gain Resources, unlock the full potency your Deva, and add more powerful cards to your deck. Your successes will be measured by the number of Elders you sway to your side. The game ends immediately when a player has scored 4 Elders.
+        </p>
+      </section>
+
+      <section class="content-grid">
+        <nord-card>
+          <div class="profile-header">
+            <img src="assets/deva-decorative.png" class="card" alt="Image of a Deva card" />
+            <h2>Your Deva</h2>
+          </div>
+          <p>
+            Each Deva has a unique ability that will guide your strategy. Meet a special condition to <strong>Empower</strong> your Deva and unlock its full potency.
+          </p>
+        </nord-card>
+
+        <nord-card>
+          <div class="profile-header">
+            <img src="assets/starter-deck.png" class="card" alt="Image of the ten-card starting deck" />
+            <h2>Your Deck</h2>
+          </div>
+          <p>
+            Each player starts with the same 10-card deck. Tailor your deck to your strategy by <strong>Recruiting</strong> new cards directly to your hand.
+          </p>
+        </nord-card>
+
+        <nord-card>
+          <img src="assets/recruit%20space.png" class="card" style="padding: 20px" alt="Image of the Recruit board space" />
+          <h2>Your Avatar</h2>
+          <p>
+            Visit board spaces with your Avatar to gather Resources or pay them and advance your strategy.
+          </p>
+        </nord-card>
+      </section>
+
+      <nord-card class="accordion-card">
+        <h2>Game Flow</h2>
+        <p>
+          Each player's turn consists of the following steps.
+        </p>
+        <nord-accordion>
+          <nord-accordion-item value="step-1">
+            <nord-accordion-header>
+              <nord-accordion-trigger>1. Move Avatar</nord-accordion-trigger>
+            </nord-accordion-header>
+            <nord-accordion-panel>
+                You must move your Avatar to a new, unoccupied board space.
+            </nord-accordion-panel>
+          </nord-accordion-item>
+
+          <nord-accordion-item value="step-2">
+            <nord-accordion-header>
+              <nord-accordion-trigger>2. Play Card</nord-accordion-trigger>
+            </nord-accordion-header>
+            <nord-accordion-panel>
+              Play one card from your hand into your mantra. Your mantra is a sequence of five cards. The cards in your mantra can <strong>Harmonize</strong> with each other or lead you to <em>Enlightenment</em>.
+            </nord-accordion-panel>
+          </nord-accordion-item>
+
+          <nord-accordion-item value="step-3">
+            <nord-accordion-header>
+              <nord-accordion-trigger>3. Resolve</nord-accordion-trigger>
+            </nord-accordion-header>
+            <nord-accordion-panel>
+              Resolve your chosen space and played card in any order. Use the Resources from the space to pay for the effects of your card, or vice versa.
+            </nord-accordion-panel>
+          </nord-accordion-item>
+
+          <nord-accordion-item value="step-4">
+            <nord-accordion-header>
+              <nord-accordion-trigger>4. Mantra Finish</nord-accordion-trigger>
+            </nord-accordion-header>
+            <nord-accordion-panel>
+              If your mantra has five or more cards, finish it by discarding the cards and claiming a reward.
+            </nord-accordion-panel>
+          </nord-accordion-item>
+
+          <nord-accordion-item value="step-5">
+            <nord-accordion-header>
+              <nord-accordion-trigger>5. Calamity</nord-accordion-trigger>
+            </nord-accordion-header>
+            <nord-accordion-panel>
+              After enough mantras have been completed, the Calamities come to a head, allowing players to claim rewards if they've invested enough Strength...or suffer the consequences if they haven't.
+            </nord-accordion-panel>
+          </nord-accordion-item>
+
+          <nord-accordion-item value="step-6">
+            <nord-accordion-header>
+              <nord-accordion-trigger>6. Draw</nord-accordion-trigger>
+            </nord-accordion-header>
+            <nord-accordion-panel>
+              Refill your hand to 4 cards.
+            </nord-accordion-panel>
+          </nord-accordion-item>
+        </nord-accordion>
+      </nord-card>
+
+      <section class="content-grid">
+        <nord-card>
+          <div class="profile-header">
+            <img src="assets/cycle.png" class="card" alt="Image of the Cycle, a row of cards" />
+            <h2>Corruption and the Cycle</h2>
+          </div>
+          <p>
+            The Cycle is a row of cards that players can <strong>Recruit</strong>. It is made up of cards drawn from the Dawn and Dusk decks. The Dusk cards are generally stronger and cost more Resources. As the game wears on, Corruption increases and the Cycle shifts to offer more Dusk cards and fewer Dawn cards, creating a natural ratcheting of tension.
+          </p>
+        </nord-card>
+
+        <nord-card>
+          <div class="profile-header">
+            <img src="assets/Asura-Warlord.jpg" class="card" style="padding: 40px" alt="Image of an Asura card" />
+            <h2>The Asura</h2>
+          </div>
+          <p>
+            The Dusk deck also contains the fearsome Asura, expensive cards that change the rules until they are defeated.
+          </p>
+          <p>
+            As Corruption increases, Asura are more likely to appear in the Cycle, compounding their effects and making each game unique.
+          </p>
+        </nord-card>
+
+        <nord-card>
+          <img src="assets/calamities.png" class="card" style="padding: 20px" alt="Image of two Calamity cards" />
+          <h2>Calamities</h2>
+          <p>
+            Calamities beset society, offering rewards to those who can be muster enough Strength to confront them.
+          </p>
+          <p>
+            Access to Calamities is constrained by Avatar placement and cards played, creating strategic considerations for players as they navigate the game.
+          </p>
+        </nord-card>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Studio Jophiel LLC</p>
+    </footer>
+  </body>
+</html>

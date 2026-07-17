@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "nord": {
+      "source": "nordhealth.design",
+      "sourceType": "well-known",
+      "computedHash": "7389d50c52369cfcf040a310624b4ac81edf3c6347f01b9a29114e617fa0b4c0"
+    }
+  }
+}

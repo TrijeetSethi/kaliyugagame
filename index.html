@@ -3,35 +3,101 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kali Yuga</title>
+    <title>Kali Yuga | Home</title>
+    <link rel="stylesheet" href="https://nordcdn.net/ds/css/5.2.3/nord.min.css" />
+    <!-- Favicon links -->
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <!-- Fonts -->
+     <link rel="stylesheet" href="https://use.typekit.net/pug1kcl.css">
+    <!-- Nord WebComponents -->
+    <script type="module" src="https://nordcdn.net/ds/components/5.0.3/index.js"></script>
+    
+    <meta name="description" content="The home page for the board game Kali Yuga." />
   </head>
   <body>
-    <header>
-      <div>Kali Yuga</div>
-      <nav>
-        <div>Rulebook</div>
-        <div>Card Art</div>
-        <div>About</div>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <img src="assets/Title%20Text.png" alt="Kali Yuga home" />
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="how-to-play.html">How to Play</a>
+        <a class="nav-link" href="contact.html">Contact</a>
       </nav>
     </header>
+
     <main>
-      <section>
-        <div>A deck building game of Indian legend</div>
-        <div>Fast-paced fun!</div>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">The deck-building game of Indian legend</p>
+          <h1 class="hero-title-mark">
+            <img src="assets/Title%20Text.png" alt="Kali Yuga" />
+          </h1>
+          <p class="hero-text">
+            Kali Yuga is a middleweight deck-building worker-placement strategy game for 2–4 players.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="how-to-play.html">Learn the Game</a>
+            <a class="button secondary" href="contact.html">Reach the Designers</a>
+          </div>
+        </div>
+
+        <nord-card class="hero-card">
+          <h2>
+            <img src="assets/lotus.svg" class="symbol-saffron" />
+            Why it stands out
+          </h2>
+          <ul>
+            <li>Fast, tactical play</li>
+            <li>South Asian mythic themes</li>
+            <li>Each game is different</li>
+          </ul>
+        </nord-card>
       </section>
-      <section>
-        <div>Kali Yuga, the Age of Despair, has descended upon the land. Calamities are tearing apart society while corruption festers within its underbelly.</div>
-        <div>The Devas, the deities that rule over this land, prepare for the world to be reborn into a golden age as society collapses and the natural order inverts.</div>
-        <div>For when the sun sets on Kali Yuga, the Kalki will appear to reforge the world into the next stage of existence. But which Deva will be Kalki?</div>
-        <div>That is for you to decide.</div>
-      </section>
-      <section>
-        <div>Rulebook</div>
-        <div>Card Art Gallery</div>
+
+      <section class="content-grid">
+        <nord-card>
+          <h2>
+            <img src="assets/lotus.svg" class="symbol-saffron" />
+            Setting
+          </h2>
+          <p>
+            Kali Yuga, the Age of Despair, has descended upon the land. Calamities are tearing apart society while corruption festers within its underbelly.
+          </p>
+        </nord-card>
+
+        <nord-card>
+          <h2>
+            <img src="assets/lotus.svg" class="symbol-saffron" />
+            The Devas
+          </h2>
+          <p>
+            The Devas, the deities that rule over this land, prepare for the world to be reborn into a golden age as society collapses and the natural order inverts.
+          </p>
+        </nord-card>
+
+        <nord-card>
+          <h2>
+            <img src="assets/lotus.svg" class="symbol-saffron" />
+            Who Will Be Kalki?
+          </h2>
+          <p>
+            When the sun sets on Kali Yuga, the Kalki will appear to reforge the world into the next stage of existence. But which Deva will be Kalki?
+          </p>
+          <p>
+            That is for you to decide.
+          </p>
+        </nord-card>
       </section>
     </main>
-    <footer>
-      <div>2026</div>
+
+    <footer class="site-footer">
+      <p>© 2026 Studio Jophiel LLC</p>
     </footer>
   </body>
 </html>
