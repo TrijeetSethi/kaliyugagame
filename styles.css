@@ -35,6 +35,9 @@ h1, h2, h3, h4, h5, h6 {
 a {
   color: inherit;
   text-decoration: none;
+  &:hover {
+    text-decoration: underline;
+  }
 }
 
 .site-header {
@@ -228,6 +231,17 @@ nord-button {
     flex-direction: column;
     gap: 0.8rem;
   }
+}
+
+img.profile {
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+  border-radius: 5%;
+}
+
+.profile-header {
+  text-align: center;
 }
 
 .lotus-saffron {
