@@ -47,7 +47,7 @@ body{font-family:var(--sans);color:var(--cream);-webkit-print-color-adjust:exact
 /* faint mandala watermark */
 .sheet::before{
   content:"";position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);
-  width:6.6in;height:6.6in;background:url('assets/mandala_mark.svg') center/contain no-repeat;
+  width:6.6in;height:6.6in;background:url('assets/background-lotus.svg') center/contain no-repeat;
   opacity:.10;pointer-events:none;z-index:0;
 }
 .sheet > *{position:relative;z-index:1;}
@@ -81,10 +81,9 @@ header{display:flex;align-items:center;justify-content:space-between;gap:.2in;pa
 /* ============ FOUR PATHS BAND ============ */
 .paths-intro{text-align:center;font-family:var(--display);font-weight:600;font-size:10.5pt;letter-spacing:2.4px;
   color:var(--gold-bright);text-transform:uppercase;margin-bottom:.055in;}
-.paths{display:grid;grid-template-columns:repeat(4,1fr);gap:.12in;}
-.pathcard{border-radius:8px;overflow:hidden;border:1px solid rgba(255,255,255,.10);
-  box-shadow:0 5px 14px rgba(0,0,0,.4);background:var(--navy-700);}
-.pathcard img{width:100%;height:1.12in;object-fit:cover;object-position:50% 12%;display:block;}
+.paths{display:grid;grid-template-columns:repeat(8,1fr);gap:.12in;}
+.pathcard img{width:100%;height:1.12in;object-fit:contain;object-position:50% 12%;display:block;
+  border-radius:8px;box-shadow:0 5px 14px rgba(0,0,0,.4);}
 .pathcard .lbl{display:flex;align-items:center;justify-content:center;gap:6px;padding:4px 0 5px;
   font-family:var(--display);font-size:7.4pt;font-weight:700;letter-spacing:2px;color:#0c0f24;text-transform:uppercase;}
 .pathcard.noble .lbl{background:linear-gradient(180deg,var(--noble),#7c53a8);color:#fff;}
@@ -176,13 +175,17 @@ footer{margin-top:.07in;display:flex;align-items:center;justify-content:space-be
 
   <div class="rule"><span class="dot"></span></div>
 
-  <!-- ============ FOUR PATHS ============ -->
+  <!-- ============ CARD BAND ============ -->
   <div class="paths-intro">Eight Devas &nbsp;·&nbsp; Four Paths &nbsp;·&nbsp; One Will Become Kalki</div>
   <div class="paths">
-    <div class="pathcard noble"><img src="assets/card_NobleDevotee.jpg" alt="Noble"><div class="lbl">Noble</div></div>
-    <div class="pathcard warlord"><img src="assets/card_WarlordDevotee.jpg" alt="Warlord"><div class="lbl">Warlord</div></div>
-    <div class="pathcard temple"><img src="assets/card_TempleDevotee.jpg" alt="Temple"><div class="lbl">Temple</div></div>
-    <div class="pathcard merchant"><img src="assets/card_MerchantDevotee.jpg" alt="Merchant"><div class="lbl">Merchant</div></div>
+    <div class="pathcard"><img src="assets/Starter.jpg" alt="Starter card"></div>
+    <div class="pathcard"><img src="assets/Starter3.jpg" alt="Starter card variant"></div>
+    <div class="pathcard"><img src="assets/Starter6.jpg" alt="Starter card variant"></div>
+    <div class="pathcard"><img src="assets/Dawn-Noble2.jpg" alt="Dawn Noble card"></div>
+    <div class="pathcard"><img src="assets/Dawn-Merchant6.jpg" alt="Dawn Merchant card"></div>
+    <div class="pathcard"><img src="assets/Dawn-Warlord13.jpg" alt="Dawn Warlord card"></div>
+    <div class="pathcard"><img src="assets/Dusk-Merchant.jpg" alt="Dusk Merchant card"></div>
+    <div class="pathcard"><img src="assets/Dusk-Temple6.jpg" alt="Dusk Temple card"></div>
   </div>
 
   <!-- ============ MAIN ============ -->
