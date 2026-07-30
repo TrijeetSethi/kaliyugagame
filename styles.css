@@ -232,6 +232,10 @@ nord-card {
   padding: 1rem 0 1.6rem;
 }
 
+.feedback-card {
+  max-width: 40rem;
+}
+
 .accordion-card {
   margin-top: 1.2rem;
   margin-bottom: 1.2rem;
