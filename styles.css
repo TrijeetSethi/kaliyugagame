@@ -111,6 +111,8 @@ h2 img {
 
 .site-nav {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1rem;
 }
 
@@ -118,6 +120,7 @@ h2 img {
   padding: 0.45rem 0.7rem;
   border-radius: 999px;
   color: var(--text);
+  white-space: nowrap;
   transition: background 180ms ease;
 }
 
